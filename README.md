@@ -120,13 +120,13 @@ I'm looking for **software engineering and AI/ML internships for summer 2027**.
 <details>
 <summary><b>Mobile</b> (1 project)</summary>
 
-- **[Axis](https://github.com/Diggy-DB/Axis)**: A Flutter app for iPhone and Mac that tracks habits, tasks, schedules, and daily reflections, with AI-written feedback. ([write-up](https://diggy-db.github.io/projects/axis/)) <sub>Dart, updated Jan 2026</sub>
+- **[Axis](https://github.com/Diggy-DB/Axis)**: A Flutter app for iPhone and Mac that tracks habits, tasks, schedules, and daily reflections, with AI-written feedback. ([write-up](https://diggy-db.github.io/projects/axis/)) <sub>Dart, updated Nov 2026</sub>
 
 </details>
 <details>
 <summary><b>Algorithms</b> (1 project)</summary>
 
-- **[Codeforces solutions](https://github.com/Diggy-DB/codeforces)**: C++ solutions to 52 Codeforces problems. <sub>C++, updated Oct 2024</sub>
+- **[Codeforces solutions](https://github.com/Diggy-DB/codeforces)**: C++ solutions to 52 Codeforces problems. <sub>C++, updated Nov 2026</sub>
 
 </details>
 <!-- PROJECTS:END -->
@@ -177,11 +177,11 @@ Bachelor of Science in Computer Science, expected December 2027
 **Recently updated**
 
 <!-- RECENT:START -->
+- [codeforces](https://github.com/Diggy-DB/codeforces): Solution to Codeforces problems <sub>Nov 2026</sub>
+- [Axis](https://github.com/Diggy-DB/Axis): Productivity <sub>Nov 2026</sub>
 - [flappy-bird-ai](https://github.com/Diggy-DB/flappy-bird-ai): Birds learn to play Flappy Bird through neuroevolution: small NumPy neural networks improved by a genetic algorithm. <sub>Nov 2026</sub>
 - [lecture-summarizer](https://github.com/Diggy-DB/lecture-summarizer): An API and web app that summarizes lecture notes by picking the sentences that best represent the whole text. <sub>Nov 2026</sub>
 - [TellSnap](https://github.com/Diggy-DB/TellSnap): Two AI storytelling apps: one turns photos and notes into a narrated meditation, the other lets people build a comic together while AI draws each page. <sub>Nov 2026</sub>
-- [Axis](https://github.com/Diggy-DB/Axis): Productivity <sub>Jan 2026</sub>
-- [codeforces](https://github.com/Diggy-DB/codeforces): Solution to Codeforces problems <sub>Oct 2024</sub>
 <!-- RECENT:END -->
 
 ---
