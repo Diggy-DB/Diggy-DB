@@ -177,7 +177,7 @@ Bachelor of Science in Computer Science, expected December 2027
 **Recently updated**
 
 <!-- RECENT:START -->
-- [steady](https://github.com/Diggy-DB/steady) <sub>Nov 2026</sub>
+- [steady](https://github.com/Diggy-DB/steady) <sub>Dec 2026</sub>
 - [codeforces](https://github.com/Diggy-DB/codeforces): Solution to Codeforces problems <sub>Nov 2026</sub>
 - [Axis](https://github.com/Diggy-DB/Axis): Productivity <sub>Nov 2026</sub>
 - [flappy-bird-ai](https://github.com/Diggy-DB/flappy-bird-ai): Birds learn to play Flappy Bird through neuroevolution: small NumPy neural networks improved by a genetic algorithm. <sub>Nov 2026</sub>
